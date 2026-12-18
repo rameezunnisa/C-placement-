@@ -1,0 +1,21 @@
+#include <stdio.h>
+
+int main()
+{
+    int i = 5;
+
+    do
+    {
+        printf("HI\n");
+        i++;
+    }
+    while (i <= 10);
+
+    return 0;
+    }
+    output:HI
+HI
+HI
+HI
+HI
+HI

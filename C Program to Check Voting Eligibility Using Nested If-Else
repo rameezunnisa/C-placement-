@@ -1,0 +1,33 @@
+#include <stdio.h>
+
+int main()
+{
+    int age, voterid;
+
+    printf("Enter age: ");
+    scanf("%d", &age);
+
+    printf("Do you have a voter ID? (1-Yes, 0-No): ");
+    scanf("%d", &voterid);
+
+    if (age >= 18)
+    {
+        if (voterid == 1)
+        {
+            printf("Eligible to vote");
+        }
+        else
+        {
+            printf("Not eligible to vote");
+        }
+    }
+    else
+    {
+        printf("Not eligible to vote");
+    }
+
+    return 0;
+}
+output:Enter age: 20
+Do you have a voter ID? (1-Yes, 0-No): 1
+Eligible to vote

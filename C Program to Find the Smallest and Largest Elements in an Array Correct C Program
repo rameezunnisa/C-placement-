@@ -1,0 +1,29 @@
+#include <stdio.h>
+
+int main()
+{
+    int a[6] = {41, 21, 8, 77, 21, -7};
+    int smallest, largest;
+
+    smallest = largest = a[0];
+
+    for (int i = 1; i < 6; i++)
+    {
+        if (a[i] < smallest)
+        {
+            smallest = a[i];
+        }
+
+        if (a[i] > largest)
+        {
+            largest = a[i];
+        }
+    }
+
+    printf("Smallest = %d\n", smallest);
+    printf("Largest = %d\n", largest);
+
+    return 0;
+}
+output:Smallest = -7
+       Largest = 77
